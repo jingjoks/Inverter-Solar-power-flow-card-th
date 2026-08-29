@@ -6,6 +6,7 @@ import { DataDto, sunsynkPowerFlowCardConfig } from '../../../types';
 import { icons } from '../../../helpers/icons';
 import {
 	UnitOfPower,
+	UnitOfElectricPotential,
 	validGridConnected,
 	validGridDisconnected,
 } from '../../../const';
@@ -347,6 +348,16 @@ export const renderGridElements = (
 					? `${Utils.convertValue(data.gridPowerL3, decimalPlaces) || 0}`
 					: `${data.gridPowerL3 || 0} ${UnitOfPower.WATT}`,
 				(e) => Utils.handlePopup(e, config.entities.grid_ct_power_L3),
+			)}
+			${createTextWithPopup(
+				'grid_voltage_value',
+				80,
+				280,
+				config.entities.grid_voltage === 'none' || !config.entities.grid_voltage,
+				'st3 left-align',
+				gridColour,
+				`${Utils.formatNumberLocale(data.gridVoltage, 1)} ${UnitOfElectricPotential.VOLT}`,
+				(e) => Utils.handlePopup(e, config.entities.grid_voltage),
 			)}
 		</svg>
 	`;

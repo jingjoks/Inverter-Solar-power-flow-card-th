@@ -5,7 +5,7 @@ import { guard } from 'lit/directives/guard.js';
 import { localize } from '../../../localize/localize';
 import { Utils } from '../../../helpers/utils';
 import { DataDto, sunsynkPowerFlowCardConfig } from '../../../types';
-import { UnitOfPower } from '../../../const';
+import { UnitOfPower, UnitOfElectricPotential } from '../../../const';
 import { renderIcon } from '../../../helpers/render-icon';
 import { renderStaticLoadIcon } from '../../shared/load/render-static-load-icon';
 import { getCompactLayoutIconConfigs } from '../../shared/load/icon-configs';
@@ -898,6 +898,16 @@ export const renderLoadElements = (
 				data.stateDayLoadEnergy?.toPowerString(true, data.decimalPlacesEnergy),
 				(e) => Utils.handlePopup(e, config.entities.day_load_energy_84),
 				true,
+			)}
+			${createTextWithPopup(
+				'load_voltage_value',
+				[2, 3, 4, 5, 6].includes(additionalLoad) ? '365' : '412',
+				[2, 3, 4, 5, 6].includes(additionalLoad) ? '190' : '282.9',
+				config.entities.load_voltage === 'none' || !config.entities.load_voltage,
+				'st10 left-align',
+				loadColour,
+				`${Utils.formatNumberLocale(data.loadVoltage, 1)} ${UnitOfElectricPotential.VOLT}`,
+				(e) => Utils.handlePopup(e, config.entities.load_voltage),
 			)}
 			${config.entities?.essential_power &&
 			config.entities.essential_power !== 'none'
