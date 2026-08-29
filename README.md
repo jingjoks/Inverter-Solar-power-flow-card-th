@@ -1,4 +1,4 @@
-# Sunsynk Power Flow Card (ฉบับภาษาไทย)
+# Inverter Solar Power Flow Card (TH)
 
 การ์ด Home Assistant สำหรับแสดงการไหลของพลังงานแบบเคลื่อนไหว จำลองหน้าจอที่แสดงบนอินเวอร์เตอร์จริง รองรับอินเวอร์เตอร์หลายยี่ห้อ เช่น Sunsynk, Deye, Solis, Lux, FoxESS, Goodwe, Huawei, PowMR และอื่นๆ (ขึ้นอยู่กับข้อมูลเซนเซอร์ที่มี)
 
@@ -54,7 +54,7 @@
 1. เปิด HACS → Frontend → เมนู ⋮ (มุมขวาบน) → **Custom repositories**
 2. ใส่ URL: `https://github.com/jingjoks/Inverter-Solar-power-flow-card-th`
 3. หมวดหมู่: **Dashboard**
-4. ค้นหา "Sunsynk Power Flow Card" แล้วติดตั้ง
+4. ค้นหา "Inverter Solar Power Flow Card" แล้วติดตั้ง
 
 ### ติดตั้งเอง (Manual)
 
