@@ -1,6 +1,7 @@
 import {
 	CSSResultGroup,
 	LitElement,
+	html,
 	PropertyValues,
 	TemplateResult,
 } from 'lit';
@@ -33,7 +34,11 @@ import {
 	validLoadValues,
 	validnonLoadValues,
 } from './const';
-import { localize } from './localize/localize';
+import {
+	localize,
+	getSunsynkCardLangOverride,
+	setSunsynkCardLangOverride,
+} from './localize/localize';
 import merge from 'lodash.merge';
 import { Utils } from './helpers/utils';
 import { fullCard } from './cards/full-card';
@@ -375,6 +380,29 @@ export class SunsynkPowerFlowCard extends LitElement {
 				pv2_current_112: 'sensor.sunsynk_pv2_current',
 			},
 		} as unknown as sunsynkPowerFlowCardConfig;
+	}
+
+	private _renderLangToggle(): TemplateResult {
+		const current = (getSunsynkCardLangOverride() || (globalData as any).hass?.language || 'en')
+			.toLowerCase()
+			.replace('-', '_');
+		const isThai = current === 'th';
+		const onToggle = (e: Event) => {
+			e.stopPropagation();
+			setSunsynkCardLangOverride(isThai ? 'en' : 'th');
+			this.requestUpdate();
+		};
+		return html`
+			<div
+				@click=${onToggle}
+				style="position:absolute; top:6px; right:8px; z-index:10; cursor:pointer;
+					background:rgba(0,0,0,0.35); color:#fff; font-size:11px; font-weight:600;
+					padding:2px 8px; border-radius:10px; user-select:none; letter-spacing:0.5px;"
+				title="สลับภาษา / Switch language"
+			>
+				${isThai ? 'TH' : 'EN'}
+			</div>
+		`;
 	}
 
 	render() {
@@ -2782,7 +2810,12 @@ export class SunsynkPowerFlowCard extends LitElement {
 		}
 
 		if (template && variantKey) {
-			return cache(keyed(variantKey, template));
+			return html`
+				<div style="position:relative;">
+					${cache(keyed(variantKey, template))}
+					${this._renderLangToggle()}
+				</div>
+			`;
 		}
 
 		return template ?? null;

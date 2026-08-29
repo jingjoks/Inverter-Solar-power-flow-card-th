@@ -50,19 +50,35 @@ const __i18nMemo = new Map<string, string>();
 const __I18N_MEMO_LIMIT = 500;
 
 function __getActiveLang(): string {
+	// Manual override from the card's own language toggle button takes
+	// top priority so card language is independent from the HA system/user locale.
+	const manualOverride = localStorage.getItem('sunsynk_card_lang_override');
+	if (manualOverride) {
+		return manualOverride.replace(/['"]+/g, '').replace('-', '_');
+	}
+
 	const langFromLocalStorage = (
 		localStorage.getItem('selectedLanguage') || 'en'
 	)
 		.replace(/['"]+/g, '')
 		.replace('-', '_');
 
-	// Preserve original resolution order
+	// Preserve original resolution order (used only when no manual override set)
 	return `${
 		(globalData as any).hass?.selectedLanguage ||
 		(globalData as any).hass?.locale?.language ||
 		(globalData as any).hass?.language ||
 		langFromLocalStorage
 	}`;
+}
+
+export function getSunsynkCardLangOverride(): string | null {
+	return localStorage.getItem('sunsynk_card_lang_override');
+}
+
+export function setSunsynkCardLangOverride(lang: string): void {
+	localStorage.setItem('sunsynk_card_lang_override', lang);
+	window.dispatchEvent(new CustomEvent('sunsynk-card-lang-changed'));
 }
 
 function __memoGet(lang: string, key: string): string | undefined {
