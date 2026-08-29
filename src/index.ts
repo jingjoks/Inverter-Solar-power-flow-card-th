@@ -3156,8 +3156,8 @@ export class SunsynkPowerFlowCard extends LitElement {
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 (window as any).customCards.push({
-	type: 'sunsynk-power-flow-card',
-	name: 'Sunsynk Power Flow Card',
+	type: 'inverter-solar-power-flow-card-th',
+	name: 'Inverter Solar Power Flow Card (TH)',
 	preview: true,
 	description: localize('common.description'),
 	configurable: true,

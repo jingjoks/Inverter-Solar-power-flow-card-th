@@ -59,7 +59,7 @@
 ### ติดตั้งเอง (Manual)
 
 1. สร้างโฟลเดอร์ใหม่ใต้ `www` ชื่อ `sunsynk-power-flow-card` เช่น `www/sunsynk-power-flow-card/`
-2. คัดลอกไฟล์ `sunsynk-power-flow-card.js` (จากโฟลเดอร์ `dist/`) ไปวางในโฟลเดอร์นั้น
+2. คัดลอกไฟล์ `inverter-solar-power-flow-card-th.js` (จากโฟลเดอร์ `dist/`) ไปวางในโฟลเดอร์นั้น
 3. เพิ่ม resource เข้า Dashboard (แนะนำต่อท้าย URL ด้วย `?ver=x` แล้วเพิ่มเลขทุกครั้งที่อัปเดต เพื่อไม่ให้ browser cache ไฟล์เก่าไว้)
 
 ## ⚠️ หมายเหตุสำคัญ

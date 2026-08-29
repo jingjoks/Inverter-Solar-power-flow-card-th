@@ -1,5 +1,5 @@
 dist/*
-!dist/sunsynk-power-flow-card.js
+!dist/inverter-solar-power-flow-card-th.js
 
 .devcontainer/*
 !.devcontainer/recommended-devcontainer.json

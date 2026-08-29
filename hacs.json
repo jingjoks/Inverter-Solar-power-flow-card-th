@@ -1,6 +1,6 @@
 {
-  "name": "Sunsynk Power Flow Card",
+  "name": "Inverter Solar Power Flow Card (TH)",
   "render_readme": true,
   "content_in_root": false,
-  "filename": "sunsynk-power-flow-card.js"
+  "filename": "inverter-solar-power-flow-card-th.js"
 }

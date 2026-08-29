@@ -49,7 +49,7 @@ const plugins = [
 export default {
   input: ['./src/index.ts'],
   output: {
-    file: 'dist/sunsynk-power-flow-card.js',
+    file: 'dist/inverter-solar-power-flow-card-th.js',
     format: 'esm',
     name: 'SunsynkPowerFlowCard',
     inlineDynamicImports: true,
