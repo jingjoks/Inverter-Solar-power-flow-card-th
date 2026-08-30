@@ -42,10 +42,10 @@ export const styles: CSSResultGroup = css`
 		fill: #f3b3ca;
 	}
 	.st3 {
-		font-size: 12px;
+		font-size: 10px;
 	}
 	.st4 {
-		font-size: 18px;
+		font-size: 15px;
 	}
 	.st5 {
 		fill: #969696;
@@ -63,7 +63,7 @@ export const styles: CSSResultGroup = css`
 		fill: #959595;
 	}
 	.st10 {
-		font-size: 20px;
+		font-size: 17px;
 	}
 	.st11 {
 		fill: transparent;
@@ -72,10 +72,10 @@ export const styles: CSSResultGroup = css`
 		display: none;
 	}
 	.st13 {
-		font-size: 28px;
+		font-size: 24px;
 	}
 	.st14 {
-		font-size: 15px;
+		font-size: 13px;
 	}
 	.remaining-energy {
 		font-size: 9px;
