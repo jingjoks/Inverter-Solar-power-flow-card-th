@@ -937,6 +937,7 @@ export const renderGridElements = (
 				gridColour,
 				`${Utils.formatNumberLocale(data.gridVoltage, 1)} ${UnitOfElectricPotential.VOLT}`,
 				(e) => Utils.handlePopup(e, config.entities.grid_voltage),
+				true,
 			)}
 			${createTextWithPopup(
 				'inverter_voltage_154',

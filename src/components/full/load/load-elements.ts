@@ -832,6 +832,7 @@ export const renderLoadElements = (
 				loadColour,
 				`${Utils.formatNumberLocale(data.loadVoltage, 1)} ${UnitOfElectricPotential.VOLT}`,
 				(e) => Utils.handlePopup(e, config.entities.load_voltage),
+				true,
 			)}
 			${createTextWithPopup(
 				'ess_load1_value_extra',

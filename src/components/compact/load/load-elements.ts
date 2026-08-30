@@ -908,6 +908,7 @@ export const renderLoadElements = (
 				loadColour,
 				`${Utils.formatNumberLocale(data.loadVoltage, 1)} ${UnitOfElectricPotential.VOLT}`,
 				(e) => Utils.handlePopup(e, config.entities.load_voltage),
+				true,
 			)}
 			${config.entities?.essential_power &&
 			config.entities.essential_power !== 'none'
