@@ -43,8 +43,8 @@ export const renderInverterElements = (
 			)}
 			${renderText(
 				'ratioe_value',
-				173,
-				260,
+				127,
+				289,
 				enableAutarky === AutarkyType.No,
 				enableAutarky === AutarkyType.Energy ? 'st4 st8 left-align' : 'st12',
 				inverterColour,
@@ -63,8 +63,8 @@ export const renderInverterElements = (
 			)}
 			${renderText(
 				'ratiop_value',
-				173,
-				260,
+				127,
+				289,
 				enableAutarky === AutarkyType.No,
 				enableAutarky === AutarkyType.Power ? 'st4 st8 left-align' : 'st12',
 				inverterColour,
@@ -83,8 +83,8 @@ export const renderInverterElements = (
 			)}
 			${renderText(
 				'ratio',
-				173,
-				273,
+				127,
+				302,
 				enableAutarky === AutarkyType.No,
 				'st3 left-align',
 				inverterColour,
