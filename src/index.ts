@@ -396,7 +396,7 @@ export class SunsynkPowerFlowCard extends LitElement {
 			<div
 				@click=${onToggle}
 				style="position:absolute; top:6px; right:8px; z-index:10; cursor:pointer;
-					background:rgba(0,0,0,0.35); color:#fff; font-size:11px; font-weight:600;
+					background:rgba(0,0,0,0.35); color:#fff; font-size:13px; font-weight:600;
 					padding:2px 8px; border-radius:10px; user-select:none; letter-spacing:0.5px;"
 				title="สลับภาษา / Switch language"
 			>
