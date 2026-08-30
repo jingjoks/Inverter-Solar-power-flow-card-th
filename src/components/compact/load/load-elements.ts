@@ -55,12 +55,12 @@ export const renderLoadElements = (
 		<!-- Load Elements -->
 		<svg id="Load" style="overflow: visible" x="${config.wide ? '30%' : '0%'}">
 			<rect
-				x="304"
-				y="203.5"
-				width="70"
-				height="30"
-				rx="4.5"
-				ry="4.5"
+				x="296.5"
+				y="200.5"
+				width="85"
+				height="36"
+				rx="5.5"
+				ry="5.5"
 				fill="none"
 				stroke="${dynamic_colour ? flowColour : loadColour}"
 				pointer-events="all"
@@ -902,7 +902,7 @@ export const renderLoadElements = (
 			${createTextWithPopup(
 				'load_voltage_value',
 				[2, 3, 4, 5, 6].includes(additionalLoad) ? '365' : '412',
-				[2, 3, 4, 5, 6].includes(additionalLoad) ? '190' : '282.9',
+				[2, 3, 4, 5, 6].includes(additionalLoad) ? '205' : '293',
 				config.entities.load_voltage === 'none' || !config.entities.load_voltage,
 				'st10 left-align',
 				loadColour,

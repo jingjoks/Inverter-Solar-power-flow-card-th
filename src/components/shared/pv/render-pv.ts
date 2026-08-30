@@ -94,10 +94,10 @@ export function renderPV(
 			}
 			<rect
 				id="${id}"
-				width="70"
-				height="30"
-				rx="4.5"
-				ry="4.5"
+				width="85"
+				height="36"
+				rx="5.5"
+				ry="5.5"
 				fill="none"
 				stroke="${gradientUrl}"
 				stroke-width="1"

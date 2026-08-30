@@ -221,6 +221,7 @@ export interface sunsynkPowerFlowCardConfig extends LovelaceCardConfig {
 		grid_name: string;
 		label_daily_grid_buy: string;
 		label_daily_grid_sell: string;
+		energy_cost_label: string;
 		export_colour: string;
 		no_grid_colour: string;
 		grid_off_colour: string;

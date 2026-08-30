@@ -51,12 +51,12 @@ export const renderBatteryElements = (
 						: 'none'};"
 				>
 					<rect
-						x="205"
-						y="285"
-						width="70"
-						height="30"
-						rx="4.5"
-						ry="4.5"
+						x="197.5"
+						y="282"
+						width="85"
+						height="36"
+						rx="5.5"
+						ry="5.5"
 						fill="none"
 						stroke="${config.battery.dynamic_colour
 							? data.flowBatColour
@@ -82,12 +82,12 @@ export const renderBatteryElements = (
 					x="${batteryCount === 2 ? '-6.5%' : '0%'}"
 				>
 					<rect
-						x="205"
-						y="290"
-						width="70"
-						height="30"
-						rx="4.5"
-						ry="4.5"
+						x="197.5"
+						y="287"
+						width="85"
+						height="36"
+						rx="5.5"
+						ry="5.5"
 						fill="none"
 						stroke="${config.battery.dynamic_colour
 							? data.flowBatColour

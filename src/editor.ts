@@ -1187,6 +1187,10 @@ export class SunSynkCardEditor
 													name: 'label_daily_grid_sell',
 													selector: { text: {} },
 												},
+												{
+													name: 'energy_cost_label',
+													selector: { text: {} },
+												},
 												{ name: 'show_absolute', selector: { boolean: {} } },
 												{
 													name: 'energy_cost_decimals',
