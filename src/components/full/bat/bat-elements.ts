@@ -466,7 +466,11 @@ export const renderBatteryElements = (
 					id="Battery1_SOC"
 					style="overflow: visible; 
                         display: ${config.entities.battery_soc_184 === 'none' ||
-					!data.stateBatterySoc.isValid()
+					!data.stateBatterySoc.isValid() ||
+					(!config.battery.hide_soc &&
+						(data.inverterProg.show ||
+							(config.battery?.shutdown_soc &&
+								!config.battery?.shutdown_soc_offgrid)))
 						? 'none'
 						: 'inline'};"
 				>
@@ -616,7 +620,11 @@ export const renderBatteryElements = (
 					id="Battery1_SOC"
 					style="overflow: visible; 
                         display: ${config.entities.battery_soc_184 === 'none' ||
-					!data.stateBatterySoc.isValid()
+					!data.stateBatterySoc.isValid() ||
+					(!config.battery.hide_soc &&
+						(data.inverterProg.show ||
+							(config.battery?.shutdown_soc &&
+								!config.battery?.shutdown_soc_offgrid)))
 						? 'none'
 						: 'inline'};"
 				>

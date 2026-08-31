@@ -902,7 +902,7 @@ export const renderLoadElements = (
 			${createTextWithPopup(
 				'load_voltage_value',
 				[2, 3, 4, 5, 6].includes(additionalLoad) ? '365' : '412',
-				[2, 3, 4, 5, 6].includes(additionalLoad) ? '205' : '293',
+				[2, 3, 4, 5, 6].includes(additionalLoad) ? '218' : '306',
 				config.entities.load_voltage === 'none' || !config.entities.load_voltage,
 				'st10 left-align',
 				loadColour,
