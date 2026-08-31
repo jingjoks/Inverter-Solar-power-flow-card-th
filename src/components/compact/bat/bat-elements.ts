@@ -122,7 +122,7 @@ export const renderBatteryElements = (
 					)}
 					${createTextWithPopup(
 						'battery_voltage_183',
-						281,
+						291,
 						299,
 						config.entities.battery_voltage_183 === 'none' ||
 							!config.entities.battery_voltage_183 ||
@@ -155,7 +155,7 @@ export const renderBatteryElements = (
 					)}
 					${createTextWithPopup(
 						'battery_current_191',
-						281,
+						291,
 						312,
 						!config.entities.battery_current_191 ||
 							config.entities.battery_current_191 === 'none' ||

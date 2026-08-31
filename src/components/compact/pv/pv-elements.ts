@@ -245,7 +245,7 @@ export const renderSolarElements = (
 			${renderText(
 				'pv1_name',
 				mppts === 1 ? '230' : '179',
-				94,
+				98,
 				true,
 				'st3 st8 right-align',
 				solarColour,
@@ -254,7 +254,7 @@ export const renderSolarElements = (
 			${renderText(
 				'pv1_efficiency',
 				mppts === 1 ? '230' : '179',
-				106,
+				109,
 				[0, 1].includes(efficiency),
 				[2, 3].includes(efficiency) ? 'st3 st8 right-align' : 'st12',
 				solarColour,
@@ -264,7 +264,7 @@ export const renderSolarElements = (
 			${renderText(
 				'pv2_name',
 				281,
-				94,
+				98,
 				mppts === 1,
 				'st3 st8 right-align',
 				solarColour,
@@ -274,7 +274,7 @@ export const renderSolarElements = (
 			${renderText(
 				'pv2_efficiency',
 				281,
-				106,
+				109,
 				mppts === 1 || [0, 1].includes(efficiency),
 				[2, 3].includes(efficiency) ? 'st3 st8 right-align' : 'st12',
 				solarColour,
@@ -284,7 +284,7 @@ export const renderSolarElements = (
 			${renderText(
 				'pv3_name',
 				105,
-				94,
+				98,
 				[1, 2].includes(mppts),
 				'st3 st8 right-align',
 				solarColour,
@@ -294,7 +294,7 @@ export const renderSolarElements = (
 			${renderText(
 				'pv3_efficiency',
 				105,
-				106,
+				109,
 				[1, 2].includes(mppts) || [0, 1].includes(efficiency),
 				[2, 3].includes(efficiency) ? 'st3 st8 right-align' : 'st12',
 				solarColour,
@@ -304,7 +304,7 @@ export const renderSolarElements = (
 			${renderText(
 				'pv4_name',
 				357,
-				94,
+				98,
 				[1, 2, 3].includes(mppts),
 				'st3 st8 right-align',
 				solarColour,
@@ -314,7 +314,7 @@ export const renderSolarElements = (
 			${renderText(
 				'pv4_efficiency',
 				357,
-				106,
+				109,
 				[1, 2, 3].includes(mppts) || [0, 1].includes(efficiency),
 				[2, 3].includes(efficiency) ? 'st3 st8 right-align' : 'st12',
 				solarColour,
@@ -324,7 +324,7 @@ export const renderSolarElements = (
 			${renderText(
 				'total_pv_efficiency',
 				215,
-				156,
+				162,
 				mppts === 1,
 				[2, 3].includes(efficiency) ? 'st3 st8' : 'st12',
 				solarColour,
@@ -481,7 +481,7 @@ export const renderSolarElements = (
 			${createTextWithPopup(
 				'pv1_voltage',
 				mppts === 1 ? '244.7' : '194',
-				106,
+				109,
 				!config.entities.pv1_voltage_109 ||
 					config.entities.pv1_voltage_109 === 'none' ||
 					!data.statePV1Voltage.isValid(),
@@ -497,7 +497,7 @@ export const renderSolarElements = (
 			${createTextWithPopup(
 				'pv1_current',
 				mppts === 1 ? '244.7' : '194',
-				94,
+				98,
 				!config.entities.pv1_current_110 ||
 					config.entities.pv1_current_110 === 'none' ||
 					!data.statePV1Current.isValid(),
@@ -513,7 +513,7 @@ export const renderSolarElements = (
 			${createTextWithPopup(
 				'pv2_voltage',
 				296,
-				106,
+				109,
 				!config.entities.pv2_voltage_111 ||
 					config.entities.pv2_voltage_111 === 'none' ||
 					mppts === 1 ||
@@ -530,7 +530,7 @@ export const renderSolarElements = (
 			${createTextWithPopup(
 				'pv2_current',
 				296,
-				94,
+				98,
 				!config.entities.pv2_current_112 ||
 					config.entities.pv2_current_112 === 'none' ||
 					mppts === 1 ||
@@ -547,7 +547,7 @@ export const renderSolarElements = (
 			${createTextWithPopup(
 				'pv3_voltage',
 				120,
-				106,
+				109,
 				!config.entities.pv3_voltage_113 ||
 					config.entities.pv3_voltage_113 === 'none' ||
 					[1, 2].includes(mppts) ||
@@ -564,7 +564,7 @@ export const renderSolarElements = (
 			${createTextWithPopup(
 				'pv3_current',
 				120,
-				94,
+				98,
 				!config.entities.pv3_current_114 ||
 					config.entities.pv3_current_114 === 'none' ||
 					[1, 2].includes(mppts) ||
@@ -581,7 +581,7 @@ export const renderSolarElements = (
 			${createTextWithPopup(
 				'pv4_voltage',
 				372,
-				106,
+				109,
 				!config.entities.pv4_voltage_115 ||
 					config.entities.pv4_voltage_115 === 'none' ||
 					[1, 2, 3].includes(mppts) ||
@@ -598,7 +598,7 @@ export const renderSolarElements = (
 			${createTextWithPopup(
 				'pv4_current',
 				372,
-				94,
+				98,
 				!config.entities.pv4_current_116 ||
 					config.entities.pv4_current_116 === 'none' ||
 					[1, 2, 3].includes(mppts) ||

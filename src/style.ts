@@ -44,6 +44,9 @@ export const styles: CSSResultGroup = css`
 	.st3 {
 		font-size: 9px;
 	}
+	.st3-xs {
+		font-size: 7px;
+	}
 	.st4 {
 		font-size: 14px;
 	}
