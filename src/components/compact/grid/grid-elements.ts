@@ -275,7 +275,7 @@ export const renderGridElements = (
                     ${createTextWithPopup(
 											'energy_cost',
 											105,
-											195,
+											191,
 											!!(
 												config.entities?.energy_cost_buy &&
 												data.stateEnergyCostBuy.isValid()
@@ -290,7 +290,7 @@ export const renderGridElements = (
                     ${createTextWithPopup(
 											'energy_cost',
 											105,
-											195,
+											191,
 											!!(
 												config.entities?.energy_cost_sell &&
 												data.stateEnergyCostSell.isValid()

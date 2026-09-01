@@ -318,7 +318,7 @@ export const renderInverterElements = (
 			${createTextWithPopup(
 				'inverter_voltage_154',
 				270.2,
-				168.2,
+				165.2,
 				config.entities.inverter_voltage_154 === 'none' ||
 					!config.entities.inverter_voltage_154,
 				'st3 left-align',
@@ -341,7 +341,7 @@ export const renderInverterElements = (
 			${createTextWithPopup(
 				'load_frequency_192',
 				270.2,
-				192.6,
+				189.6,
 				config.entities.load_frequency_192 === 'none' ||
 					!config.entities.load_frequency_192,
 				'st3 left-align',
@@ -353,7 +353,7 @@ export const renderInverterElements = (
 			${createTextWithPopup(
 				'inverter_current_164',
 				270.2,
-				180.4,
+				177.4,
 				config.entities.inverter_current_164 === 'none' ||
 					!config.entities.inverter_current_164,
 				'st3 left-align',
