@@ -6,7 +6,6 @@ import { DataDto, sunsynkPowerFlowCardConfig } from '../../../types';
 import { icons } from '../../../helpers/icons';
 import {
 	UnitOfPower,
-	UnitOfElectricPotential,
 	validGridConnected,
 	validGridDisconnected,
 } from '../../../const';
@@ -108,12 +107,12 @@ export const renderGridElements = (
 				: 'inline'};"
 		>
 			<rect
-				x="95.5"
-				y="200.5"
-				width="85"
-				height="36"
-				rx="5.5"
-				ry="5.5"
+				x="103"
+				y="203.5"
+				width="70"
+				height="30"
+				rx="4.5"
+				ry="4.5"
 				fill="none"
 				stroke="${gridColour}"
 				pointer-events="all"
@@ -275,14 +274,14 @@ export const renderGridElements = (
                     ${createTextWithPopup(
 											'energy_cost',
 											105,
-											191,
+											195,
 											!!(
 												config.entities?.energy_cost_buy &&
 												data.stateEnergyCostBuy.isValid()
 											),
 											`${!config.show_grid ? 'st12' : 'st3 left-align'}`,
 											gridColour,
-											`${Utils.formatNumberLocale(data.energyCost, 2)} ${data.stateEnergyCostBuy.getUOM()}${config.grid.energy_cost_label ? ` (${config.grid.energy_cost_label})` : ''}`,
+											`${Utils.formatNumberLocale(data.energyCost, 2)} ${data.stateEnergyCostBuy.getUOM()}`,
 											(e) =>
 												Utils.handlePopup(e, config.entities.energy_cost_buy),
 										)}}`
@@ -290,14 +289,14 @@ export const renderGridElements = (
                     ${createTextWithPopup(
 											'energy_cost',
 											105,
-											191,
+											195,
 											!!(
 												config.entities?.energy_cost_sell &&
 												data.stateEnergyCostSell.isValid()
 											),
 											`${!config.show_grid ? 'st12' : 'st3 left-align'}`,
 											gridColour,
-											`${Utils.formatNumberLocale(data.energyCost, 2)} ${data.stateEnergyCostSell.getUOM()}${config.grid.energy_cost_label ? ` (${config.grid.energy_cost_label})` : ''}`,
+											`${Utils.formatNumberLocale(data.energyCost, 2)} ${data.stateEnergyCostSell.getUOM()}`,
 											(e) =>
 												Utils.handlePopup(e, config.entities.energy_cost_sell),
 											false,
@@ -348,17 +347,6 @@ export const renderGridElements = (
 					? `${Utils.convertValue(data.gridPowerL3, decimalPlaces) || 0}`
 					: `${data.gridPowerL3 || 0} ${UnitOfPower.WATT}`,
 				(e) => Utils.handlePopup(e, config.entities.grid_ct_power_L3),
-			)}
-			${createTextWithPopup(
-				'grid_voltage_value',
-				5,
-				314,
-				config.entities.grid_voltage === 'none' || !config.entities.grid_voltage,
-				'st3 left-align',
-				gridColour,
-				`${Utils.formatNumberLocale(data.gridVoltage, 1)} ${UnitOfElectricPotential.VOLT}`,
-				(e) => Utils.handlePopup(e, config.entities.grid_voltage),
-				true,
 			)}
 		</svg>
 	`;

@@ -3,7 +3,7 @@ import { CustomEntity } from './inverters/dto/custom-entity';
 
 declare global {
 	interface HTMLElementTagNameMap {
-		'inverter-solar-power-flow-card-th': LovelaceCard;
+		'sunsynk-power-flow-card': LovelaceCard;
 	}
 }
 
@@ -221,7 +221,6 @@ export interface sunsynkPowerFlowCardConfig extends LovelaceCardConfig {
 		grid_name: string;
 		label_daily_grid_buy: string;
 		label_daily_grid_sell: string;
-		energy_cost_label: string;
 		export_colour: string;
 		no_grid_colour: string;
 		grid_off_colour: string;
@@ -278,7 +277,6 @@ export interface CardConfigEntities {
 	battery2_soh: string;
 	grid_power_169: string;
 	grid_voltage: string;
-	load_voltage: string;
 	day_grid_import_76: string;
 	day_grid_export_77: string;
 	grid_ct_power_172: string;
@@ -456,8 +454,6 @@ export interface DataDto {
 	inverterVoltage;
 	inverterVoltageL2;
 	inverterVoltageL3;
-	gridVoltage;
-	loadVoltage;
 	batteryVoltage;
 	battery2Voltage;
 	batLineWidth;

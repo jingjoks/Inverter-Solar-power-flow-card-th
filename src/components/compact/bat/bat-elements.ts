@@ -51,12 +51,12 @@ export const renderBatteryElements = (
 						: 'none'};"
 				>
 					<rect
-						x="197.5"
-						y="282"
-						width="85"
-						height="36"
-						rx="5.5"
-						ry="5.5"
+						x="205"
+						y="285"
+						width="70"
+						height="30"
+						rx="4.5"
+						ry="4.5"
 						fill="none"
 						stroke="${config.battery.dynamic_colour
 							? data.flowBatColour
@@ -82,12 +82,12 @@ export const renderBatteryElements = (
 					x="${batteryCount === 2 ? '-6.5%' : '0%'}"
 				>
 					<rect
-						x="197.5"
-						y="287"
-						width="85"
-						height="36"
-						rx="5.5"
-						ry="5.5"
+						x="205"
+						y="290"
+						width="70"
+						height="30"
+						rx="4.5"
+						ry="4.5"
 						fill="none"
 						stroke="${config.battery.dynamic_colour
 							? data.flowBatColour
@@ -122,7 +122,7 @@ export const renderBatteryElements = (
 					)}
 					${createTextWithPopup(
 						'battery_voltage_183',
-						291,
+						281,
 						299,
 						config.entities.battery_voltage_183 === 'none' ||
 							!config.entities.battery_voltage_183 ||
@@ -155,7 +155,7 @@ export const renderBatteryElements = (
 					)}
 					${createTextWithPopup(
 						'battery_current_191',
-						291,
+						281,
 						312,
 						!config.entities.battery_current_191 ||
 							config.entities.battery_current_191 === 'none' ||
@@ -606,10 +606,6 @@ export const renderBatteryElements = (
 						style="overflow: visible; 
                         display: ${config.entities.battery_soc_184 === 'none' ||
 						!data.stateBatterySoc.isValid() ||
-						(!config.battery.hide_soc &&
-							(data.inverterProg.show ||
-								(config.battery?.shutdown_soc &&
-									!config.battery?.shutdown_soc_offgrid))) ||
 						(compactMode && batteryCount === 2)
 							? 'none'
 							: 'inline'};"
@@ -767,10 +763,6 @@ export const renderBatteryElements = (
 						style="overflow: visible; 
                         display: ${config.entities.battery_soc_184 === 'none' ||
 						!data.stateBatterySoc.isValid() ||
-						(!config.battery.hide_soc &&
-							(data.inverterProg.show ||
-								(config.battery?.shutdown_soc &&
-									!config.battery?.shutdown_soc_offgrid))) ||
 						(compactMode && batteryCount === 2)
 							? 'none'
 							: 'inline'};"

@@ -5,7 +5,7 @@ import { guard } from 'lit/directives/guard.js';
 import { localize } from '../../../localize/localize';
 import { Utils } from '../../../helpers/utils';
 import { DataDto, sunsynkPowerFlowCardConfig } from '../../../types';
-import { UnitOfPower, UnitOfElectricPotential } from '../../../const';
+import { UnitOfPower } from '../../../const';
 import { renderIcon } from '../../../helpers/render-icon';
 import { renderStaticLoadIcon } from '../../shared/load/render-static-load-icon';
 import { getCompactLayoutIconConfigs } from '../../shared/load/icon-configs';
@@ -55,12 +55,12 @@ export const renderLoadElements = (
 		<!-- Load Elements -->
 		<svg id="Load" style="overflow: visible" x="${config.wide ? '30%' : '0%'}">
 			<rect
-				x="296.5"
-				y="200.5"
-				width="85"
-				height="36"
-				rx="5.5"
-				ry="5.5"
+				x="304"
+				y="203.5"
+				width="70"
+				height="30"
+				rx="4.5"
+				ry="4.5"
 				fill="none"
 				stroke="${dynamic_colour ? flowColour : loadColour}"
 				pointer-events="all"
@@ -897,17 +897,6 @@ export const renderLoadElements = (
 				loadColour,
 				data.stateDayLoadEnergy?.toPowerString(true, data.decimalPlacesEnergy),
 				(e) => Utils.handlePopup(e, config.entities.day_load_energy_84),
-				true,
-			)}
-			${createTextWithPopup(
-				'load_voltage_value',
-				[2, 3, 4, 5, 6].includes(additionalLoad) ? '365' : '412',
-				[2, 3, 4, 5, 6].includes(additionalLoad) ? '218' : '306',
-				config.entities.load_voltage === 'none' || !config.entities.load_voltage,
-				'st10 left-align',
-				loadColour,
-				`${Utils.formatNumberLocale(data.loadVoltage, 1)} ${UnitOfElectricPotential.VOLT}`,
-				(e) => Utils.handlePopup(e, config.entities.load_voltage),
 				true,
 			)}
 			${config.entities?.essential_power &&

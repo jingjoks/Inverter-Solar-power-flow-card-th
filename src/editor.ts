@@ -1187,10 +1187,6 @@ export class SunSynkCardEditor
 													name: 'label_daily_grid_sell',
 													selector: { text: {} },
 												},
-												{
-													name: 'energy_cost_label',
-													selector: { text: {} },
-												},
 												{ name: 'show_absolute', selector: { boolean: {} } },
 												{
 													name: 'energy_cost_decimals',
@@ -1689,12 +1685,6 @@ export class SunSynkCardEditor
 												name: 'essential_power',
 												selector: {
 													entity: { device_class: SensorDeviceClass.POWER },
-												},
-											},
-											{
-												name: 'load_voltage',
-												selector: {
-													entity: { device_class: SensorDeviceClass.VOLTAGE },
 												},
 											},
 											{

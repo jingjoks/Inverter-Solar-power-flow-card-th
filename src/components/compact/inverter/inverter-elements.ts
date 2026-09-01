@@ -43,7 +43,7 @@ export const renderInverterElements = (
 			)}
 			${renderText(
 				'ratioe_value',
-				173,
+				176,
 				260,
 				enableAutarky === AutarkyType.No,
 				enableAutarky === AutarkyType.Energy ? 'st4 st8 left-align' : 'st12',
@@ -63,7 +63,7 @@ export const renderInverterElements = (
 			)}
 			${renderText(
 				'ratiop_value',
-				173,
+				176,
 				260,
 				enableAutarky === AutarkyType.No,
 				enableAutarky === AutarkyType.Power ? 'st4 st8 left-align' : 'st12',
@@ -76,17 +76,17 @@ export const renderInverterElements = (
 				127,
 				273,
 				enableAutarky === AutarkyType.No,
-				'st3-xs left-align',
+				'st3 left-align',
 				inverterColour,
 				config.inverter.label_autarky || localize('common.autarky'),
 				true,
 			)}
 			${renderText(
 				'ratio',
-				173,
+				176,
 				273,
 				enableAutarky === AutarkyType.No,
-				'st3-xs left-align',
+				'st3 left-align',
 				inverterColour,
 				config.inverter.label_ratio || localize('common.ratio'),
 				true,
@@ -318,7 +318,7 @@ export const renderInverterElements = (
 			${createTextWithPopup(
 				'inverter_voltage_154',
 				270.2,
-				165.2,
+				168.2,
 				config.entities.inverter_voltage_154 === 'none' ||
 					!config.entities.inverter_voltage_154,
 				'st3 left-align',
@@ -341,7 +341,7 @@ export const renderInverterElements = (
 			${createTextWithPopup(
 				'load_frequency_192',
 				270.2,
-				189.6,
+				192.6,
 				config.entities.load_frequency_192 === 'none' ||
 					!config.entities.load_frequency_192,
 				'st3 left-align',
@@ -353,7 +353,7 @@ export const renderInverterElements = (
 			${createTextWithPopup(
 				'inverter_current_164',
 				270.2,
-				177.4,
+				180.4,
 				config.entities.inverter_current_164 === 'none' ||
 					!config.entities.inverter_current_164,
 				'st3 left-align',

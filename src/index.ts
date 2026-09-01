@@ -1,7 +1,6 @@
 import {
 	CSSResultGroup,
 	LitElement,
-	html,
 	PropertyValues,
 	TemplateResult,
 } from 'lit';
@@ -34,11 +33,7 @@ import {
 	validLoadValues,
 	validnonLoadValues,
 } from './const';
-import {
-	localize,
-	getSunsynkCardLangOverride,
-	setSunsynkCardLangOverride,
-} from './localize/localize';
+import { localize } from './localize/localize';
 import merge from 'lodash.merge';
 import { Utils } from './helpers/utils';
 import { fullCard } from './cards/full-card';
@@ -382,29 +377,6 @@ export class SunsynkPowerFlowCard extends LitElement {
 		} as unknown as sunsynkPowerFlowCardConfig;
 	}
 
-	private _renderLangToggle(): TemplateResult {
-		const current = (getSunsynkCardLangOverride() || (globalData as any).hass?.language || 'en')
-			.toLowerCase()
-			.replace('-', '_');
-		const isThai = current === 'th';
-		const onToggle = (e: Event) => {
-			e.stopPropagation();
-			setSunsynkCardLangOverride(isThai ? 'en' : 'th');
-			this.requestUpdate();
-		};
-		return html`
-			<div
-				@click=${onToggle}
-				style="position:absolute; top:6px; right:8px; z-index:10; cursor:pointer;
-					background:rgba(0,0,0,0.35); color:#fff; font-size:13px; font-weight:600;
-					padding:2px 8px; border-radius:10px; user-select:none; letter-spacing:0.5px;"
-				title="สลับภาษา / Switch language"
-			>
-				${isThai ? 'TH' : 'EN'}
-			</div>
-		`;
-	}
-
 	render() {
 		// Clear per-render caches
 		this._lineWidthCache.clear();
@@ -437,7 +409,6 @@ export class SunsynkPowerFlowCard extends LitElement {
 		const stateInverterVoltage = this.getEntity(
 			'entities.inverter_voltage_154',
 		);
-		const stateLoadVoltage = this.getEntity('entities.load_voltage');
 		const stateLoadFrequency = this.getEntity('entities.load_frequency_192');
 		const stateInverterCurrent = this.getEntity(
 			'entities.inverter_current_164',
@@ -809,9 +780,6 @@ export class SunsynkPowerFlowCard extends LitElement {
 				? stateInverterVoltageL3.toNum(0)
 				: stateInverterVoltageL3.toNum(1)
 			: '';
-		const loadVoltage = config.entities?.load_voltage
-			? stateLoadVoltage.toNum(1)
-			: 0;
 		const inverterCurrent = config.entities?.inverter_current_164
 			? stateInverterCurrent.toNum(1)
 			: 0;
@@ -2658,8 +2626,6 @@ export class SunsynkPowerFlowCard extends LitElement {
 			inverterVoltage,
 			inverterVoltageL2,
 			inverterVoltageL3,
-			gridVoltage,
-			loadVoltage,
 			batteryVoltage,
 			battery2Voltage,
 			stateBatteryCurrent,
@@ -2810,12 +2776,7 @@ export class SunsynkPowerFlowCard extends LitElement {
 		}
 
 		if (template && variantKey) {
-			return html`
-				<div style="position:relative;">
-					${cache(keyed(variantKey, template))}
-					${this._renderLangToggle()}
-				</div>
-			`;
+			return cache(keyed(variantKey, template));
 		}
 
 		return template ?? null;
@@ -3157,7 +3118,7 @@ export class SunsynkPowerFlowCard extends LitElement {
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 (window as any).customCards.push({
 	type: 'inverter-solar-power-flow-card-th',
-	name: 'Inverter Solar Power Flow Card (TH)',
+	name: 'PowMr Inverter - Power Monitor',
 	preview: true,
 	description: localize('common.description'),
 	configurable: true,

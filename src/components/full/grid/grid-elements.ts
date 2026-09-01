@@ -786,7 +786,7 @@ export const renderGridElements = (
 													),
 													'st3 right-align',
 													gridColour,
-													`${Utils.formatNumberLocale(data.energyCost, 2)} ${data.stateEnergyCostBuy?.getUOM()}${config.grid.energy_cost_label ? ` (${config.grid.energy_cost_label})` : ''}`,
+													`${Utils.formatNumberLocale(data.energyCost, 2)} ${data.stateEnergyCostBuy?.getUOM()}`,
 												)}
                         ${renderText(
 													'energy_cost',
@@ -828,7 +828,7 @@ export const renderGridElements = (
 													),
 													'st3 right-align',
 													gridColour,
-													`${Utils.formatNumberLocale(data.energyCost, 2)} ${data.stateEnergyCostSell?.getUOM()}${config.grid.energy_cost_label ? ` (${config.grid.energy_cost_label})` : ''}`,
+													`${Utils.formatNumberLocale(data.energyCost, 2)} ${data.stateEnergyCostSell?.getUOM()}`,
 												)}
                         ${renderText(
 													'energy_cost',
@@ -927,17 +927,6 @@ export const renderGridElements = (
 					? `${Utils.convertValue(data.gridPowerL3, decimalPlaces) || 0}`
 					: `${data.gridPowerL3 || 0} ${UnitOfPower.WATT}`,
 				(e) => Utils.handlePopup(e, config.entities.grid_ct_power_L3),
-			)}
-			${createTextWithPopup(
-				'grid_voltage_value',
-				428,
-				344,
-				config.entities.grid_voltage === 'none' || !config.entities.grid_voltage,
-				'st3 left-align',
-				gridColour,
-				`${Utils.formatNumberLocale(data.gridVoltage, 1)} ${UnitOfElectricPotential.VOLT}`,
-				(e) => Utils.handlePopup(e, config.entities.grid_voltage),
-				true,
 			)}
 			${createTextWithPopup(
 				'inverter_voltage_154',

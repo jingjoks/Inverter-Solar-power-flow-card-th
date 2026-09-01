@@ -5,7 +5,7 @@ import { guard } from 'lit/directives/guard.js';
 import { localize } from '../../../localize/localize';
 import { Utils } from '../../../helpers/utils';
 import { DataDto, sunsynkPowerFlowCardConfig } from '../../../types';
-import { UnitOfPower, UnitOfElectricPotential } from '../../../const';
+import { UnitOfPower } from '../../../const';
 import { getFullLayoutIconConfigs } from '../../shared/load/icon-configs';
 import { renderStaticLoadIcon } from '../../shared/load/render-static-load-icon';
 import { createTextWithPopup, renderText } from '../../../helpers/text-utils';
@@ -821,17 +821,6 @@ export const renderLoadElements = (
 				loadColour,
 				data.stateDayLoadEnergy.toPowerString(true, data.decimalPlacesEnergy),
 				(e) => Utils.handlePopup(e, config.entities.day_load_energy_84),
-				true,
-			)}
-			${createTextWithPopup(
-				'load_voltage_value',
-				377,
-				95,
-				config.entities.load_voltage === 'none' || !config.entities.load_voltage,
-				'st10 left-align',
-				loadColour,
-				`${Utils.formatNumberLocale(data.loadVoltage, 1)} ${UnitOfElectricPotential.VOLT}`,
-				(e) => Utils.handlePopup(e, config.entities.load_voltage),
 				true,
 			)}
 			${createTextWithPopup(
